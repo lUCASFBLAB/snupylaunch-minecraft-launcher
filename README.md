@@ -33,7 +33,17 @@ Se queres testar ou editar o código do **SnupyLaunch** na tua máquina, segue o
    ```bash
    git clone [https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher.git](https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher.git)
 
+---
 
+## 📥 Download do Launcher Pronto (.exe)
+
+Se não sabes programar e só queres jogar Minecraft 1.21.11, podes descarregar o executável oficial totalmente pronto para Windows aqui:
+
+### 🚀 [CLICA AQUI PARA BAIXAR O SNUPYLAUNCH v1.0.0](https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher/releases)
+
+*(Nota: Se o jogo congelar na barra vermelha da Mojang, certifica-te de que tens o **Java 21** instalado no teu computador!)*
+
+---
 
 
 
@@ -80,6 +90,17 @@ If you want to test or edit the **SnupyLaunch** code on your machine, follow the
 ### 🛠️ Step-by-Step in the Terminal
 1. Clone this repository to your computer:
 
+---
+
+## 📥 Download the Ready-to-Use Launcher (.exe)
+
+If you don't know how to program and just want to play Minecraft 1.21.11, you can download the official, fully ready-to-use executable for Windows here:
+
+### 🚀 [CLICK HERE TO DOWNLOAD SNUPYLAUNCH v1.0.0](https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher/releases)
+
+*(Note: If the game freezes on the red Mojang bar, make sure you have **Java 21** installed on your computer!)*
+
+---
 ``bash
 
 git clone [https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher.git](https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher.git)
