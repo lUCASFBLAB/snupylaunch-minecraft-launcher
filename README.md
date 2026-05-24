@@ -38,3 +38,13 @@ O launcher procura um arquivo `update.json` local ou remoto. Adicione um `update
 ## Mods
 
 Use o botão `Manage Mods` para abrir o gerenciador de mods do Minecraft.
+
+---
+
+## 🤝 Como Contribuir
+
+Adoras o SnupyLaunch e queres ajudar a melhorá-lo? Boa! Podes contribuir de várias formas:
+
+1. **Reportar Bugs:** Se o launcher crashar ou der erro com alguma versão do Mine, abre uma [Issue](https://github.com/lucasptoficial-cmd/snupylaunch-minecraft-launcher/issues).
+2. **Sugerir Ideias:** Queres um botão novo, suporte a skins ou texturas? Deixa a tua sugestão nas Issues!
+3. **Melhorar o Código:** Faz um *Fork* do projeto, altera o código e envia um *Pull Request*. Qualquer ajuda com o XAML ou lógica em C# é muito bem-vinda!
